@@ -1,0 +1,16 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/admin/page": "/admin",
+  "/api/chat/route": "/api/chat",
+  "/bikes/[id]/page": "/bikes/[id]",
+  "/bikes/page": "/bikes",
+  "/booking/page": "/booking",
+  "/dashboard/page": "/dashboard",
+  "/forgot-password/page": "/forgot-password",
+  "/icon/route": "/icon",
+  "/login/page": "/login",
+  "/page": "/",
+  "/register/page": "/register",
+  "/reset-password/page": "/reset-password"
+}
